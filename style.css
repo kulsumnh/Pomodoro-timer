@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #d7ecf7;
+    padding: 40px;
+    width: 360px;
+    text-align: center;
+    border-radius: 25px;
+    border: 6px solid #1f3651;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 1.0);
+}
+
+h1 {
+    font-size: 30px;
+    color: #1b3352;
+    margin-bottom: 30px;
+    font-family: cursive;
+}
+
+/* Tombol sejajar */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+
+}
+
+/* Samakan ukuran tombol mode */
+.top-buttons button {
+    width: 120px;
+}
+
+button {
+    background-color: #a8cbe0;
+    color: #23405f;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #6392ad;
+}
+
+/* Timer */
+#timer {
+    font-size: 70px;
+    font-weight: bold;
+    color: #1b3352;
+    margin: 20px 0;
+    border-bottom: 3px solid #1b3352;
+    display: inline-block;
+    padding: 5px 20px;
+}
+
+/* Penyemangat */
+.motivation {
+    margin-top: 15px;
+    font-style: italic;
+    color: #23405f;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+
